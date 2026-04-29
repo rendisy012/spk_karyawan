@@ -1,0 +1,38 @@
+name: spk_karyawan
+description: Sistem Pendukung Keputusan Karyawan - ETS SPK 2025/2026
+
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: ^2.3.3
+  path: ^1.9.0
+  path_provider: ^2.1.4
+  provider: ^6.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  # Package untuk generate icon otomatis
+  flutter_launcher_icons: ^0.13.1
+
+# Konfigurasi Logo Aplikasi
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/app_icon.png"
+  min_sdk_android: 21
+
+flutter:
+  uses-material-design: true
+
+  # Mendaftarkan folder assets agar file gambar dikenali
+  assets:
+    - assets/images/
